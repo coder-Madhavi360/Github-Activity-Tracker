@@ -1,7 +1,9 @@
-Flask
+﻿Flask
 requests
 python-dotenv
 pandas
 openpyxl
 matplotlib
 reportlab
+fpdf
+gunicorn
